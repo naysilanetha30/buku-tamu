@@ -24,6 +24,10 @@ Pesan: wajib, maksimal 500 karakter setelah trim.
 - W9-03: Klik label Nama, Email, Pesan -> Fokus berpindah ke masing-masing kolom input (Lulus)
 - W9-04: Tekan Tab sampai tombol Kirim -> Urutan fokus berpindah berurutan dan terlihat jelas (Lulus)
 - W9-05: Lebar layar 360px -> Tampilan form responsif tanpa gulir horizontal (Lulus)
+- W10-01: Buka latihan.php dengan jumlah=1, status="aktif" -> Tampil "Jumlah pesan: 1" dan "Form siap." (Lulus)
+- W10-02: Ubah jumlah=3 -> Tampil "Jumlah pesan: 3" dan "Form siap." (Lulus)
+- W10-03: Ubah status="tutup" -> Tampil "Jumlah pesan: 3" dan "Form ditutup." (Lulus)
+- Cek lingkungan & tujuan: PHP 8.1.10 dengan mbstring tersedia; submit form mengarah ke proses.php tanpa 404 (Lulus)
 
 ## Perbaikan
 -
