@@ -28,6 +28,11 @@ Pesan: wajib, maksimal 500 karakter setelah trim.
 - W10-02: Ubah jumlah=3 -> Tampil "Jumlah pesan: 3" dan "Form siap." (Lulus)
 - W10-03: Ubah status="tutup" -> Tampil "Jumlah pesan: 3" dan "Form ditutup." (Lulus)
 - Cek lingkungan & tujuan: PHP 8.1.10 dengan mbstring tersedia; submit form mengarah ke proses.php tanpa 404 (Lulus)
+- W11-01 s.d. W11-04 (Versi 1 kolom): Nama Rani tampil, spasi tepi ter-trim, akses GET ditolak 405, ketidakcocokan atribut name menghasilkan nilai kosong lalu dipulihkan (Lulus)
+- W11-05: Kirim nama Rani, email rani@example.com, pesan Halo kampus -> Ketiga nilai tampil sesuai isian (Lulus)
+- W11-06: Kirim pesan <b>Halo</b> -> Tag tampil literal sebagai teks biasa tanpa menjadi tebal berkat htmlspecialchars (Lulus)
+- W11-07: Kirim pesan dua baris -> Baris baru tetap terjaga sesuai white-space: pre-wrap (Lulus)
+- W11-08: Akses langsung proses.php via address bar -> Permintaan GET ditolak dengan status 405 (Lulus)
 
 ## Perbaikan
 -
