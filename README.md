@@ -47,7 +47,7 @@ Pesan: wajib, maksimal 500 karakter setelah trim.
 -
 
 ## Catatan perbaikan
-- Tidak ditemukan bug atau kegagalan fungsi pada kode; seluruh pengujian dari Minggu 9 hingga Minggu 12 lulus sesuai ketentuan.
+- Tidak ditemukan bug atau kegagalan fungsi pada kode, seluruh pengujian dari Minggu 9 hingga Minggu 12 lulus sesuai ketentuan.
 
 ## Luaran akhir
 Tautan repository: https://github.com/naysilanetha30/buku-tamu
