@@ -45,10 +45,10 @@ Pesan: wajib, maksimal 500 karakter setelah trim.
 
 ## Perbaikan
 -
-gi
+
 ## Catatan perbaikan
 - Tidak ditemukan bug atau kegagalan fungsi pada kode; seluruh pengujian dari Minggu 9 hingga Minggu 12 lulus sesuai ketentuan.
 
 ## Luaran akhir
 Tautan repository: https://github.com/naysilanetha30/buku-tamu
-Tautan video: AKAN DIISI SETELAH MINGGU 12
+Tautan video: https://drive.google.com/file/d/1Jbjloo9YO6TfzIi1EfKEFKodyEv7r4C6/view?usp=sharing
